@@ -1,0 +1,18 @@
+[
+    {
+        "timestamp": "2026-04-25 15:44:25",
+        "city": "Imus",
+        "temperature": "+35\u00c2\u00b0C",
+        "humidity": "50%",
+        "condition": "Sunny",
+        "feels_like": "+40\u00c2\u00b0C"
+    },
+    {
+        "timestamp": "2026-04-25 15:44:26",
+        "city": "Imus",
+        "temperature": "+35\u00c2\u00b0C",
+        "humidity": "50%",
+        "condition": "Sunny",
+        "feels_like": "+40\u00c2\u00b0C"
+    }
+]
